@@ -1,0 +1,363 @@
+2025-01-25 01:50:32,356 - INFO: Loaded dataset with 1000 rows
+2025-01-25 01:50:32,358 - ERROR: Model loading error: [E050] Can't find model 'en_core_web_sm'. It doesn't seem to be a Python package or a valid path to a data directory.
+2025-01-25 01:50:32,358 - ERROR: An error occurred: [E050] Can't find model 'en_core_web_sm'. It doesn't seem to be a Python package or a valid path to a data directory.
+2025-01-25 01:52:33,831 - INFO: Loaded dataset with 1000 rows
+2025-01-25 01:52:34,307 - INFO: Use pytorch device_name: mps
+2025-01-25 01:52:34,308 - INFO: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-01-25 01:54:04,920 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:54:04,933 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:54:08,683 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:54:08,687 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:54:14,573 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:54:14,577 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:54:22,675 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:54:22,677 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:54:25,930 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:54:25,930 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:54:28,843 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:54:28,845 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:54:35,410 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:54:35,421 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:54:39,779 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:54:39,788 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:54:44,427 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:54:44,431 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:54:46,656 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:54:46,660 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:54:48,975 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:54:48,978 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:54:50,276 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:54:50,278 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:54:55,806 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:54:55,812 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:54:57,145 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:54:57,147 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:55:03,845 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:55:03,851 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:55:12,141 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:55:12,146 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:55:13,218 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:55:13,221 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:55:15,090 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:55:15,093 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:55:19,316 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:55:19,325 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:55:20,895 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:55:20,898 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:55:22,536 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:55:22,538 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:55:29,002 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:55:29,007 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:55:30,858 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:55:30,860 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:55:32,920 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:55:32,923 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:55:40,629 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:55:40,640 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:55:43,375 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:55:43,385 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:55:50,365 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:55:50,369 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:55:59,639 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:55:59,643 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:56:05,107 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:56:05,112 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:56:08,399 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:56:08,402 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:56:10,286 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:56:10,289 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:56:12,963 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:56:12,965 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:56:19,335 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:56:19,339 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:56:22,484 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:56:22,487 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:56:26,518 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:56:26,520 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:56:27,754 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:56:27,757 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:56:29,508 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:56:29,518 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:56:33,670 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:56:33,672 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:56:35,262 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:56:35,266 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:56:40,695 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:56:40,699 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:56:42,910 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:56:42,920 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:56:51,473 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:56:51,479 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:56:54,204 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:56:54,214 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:56:56,242 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:56:56,247 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:57:03,210 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:57:03,212 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:57:07,471 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:57:07,488 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:57:08,928 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:57:08,937 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:57:10,438 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:57:10,441 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:57:17,304 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:57:17,307 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:57:20,807 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:57:20,811 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:57:29,363 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:57:29,366 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:57:31,918 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:57:31,923 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:57:36,531 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:57:36,533 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:57:37,313 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:57:37,315 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:57:41,995 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:57:41,997 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:57:46,071 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:57:46,072 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:57:48,761 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:57:48,763 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:57:50,543 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:57:50,549 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:57:54,387 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:57:54,388 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:57:55,648 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:57:55,651 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:57:59,598 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:57:59,611 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:58:01,409 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:58:01,411 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:58:11,479 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:58:11,482 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:58:16,945 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:58:16,949 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:58:19,510 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:58:19,514 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:58:21,636 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:58:21,640 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:58:26,402 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:58:26,408 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:58:29,091 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:58:29,093 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:58:32,963 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:58:32,966 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:58:36,332 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:58:36,336 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:58:40,966 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:58:40,969 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:58:42,958 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:58:42,961 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:58:46,230 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:58:46,238 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:58:48,541 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:58:48,576 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:58:49,730 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:58:49,734 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:58:51,532 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:58:51,542 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:58:52,498 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:58:52,500 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:58:56,815 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:58:56,820 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:59:04,473 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:59:04,484 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:59:07,708 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:59:07,711 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:59:11,022 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:59:11,031 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:59:16,444 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:59:16,456 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:59:19,126 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:59:19,130 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 01:59:20,640 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:59:20,644 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 01:59:23,929 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:59:23,932 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 01:59:34,067 - INFO: Loaded dataset with 100 rows
+2025-01-25 01:59:34,541 - INFO: Use pytorch device_name: mps
+2025-01-25 01:59:34,542 - INFO: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-01-25 01:59:54,396 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 01:59:54,406 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 02:00:00,422 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:00:00,427 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 02:00:03,622 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:00:03,623 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 02:00:07,463 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:00:07,467 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 02:00:09,490 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:00:09,492 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 02:00:11,112 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:00:11,116 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 02:00:14,618 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:00:14,627 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 02:00:17,665 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:00:17,669 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 02:01:03,416 - INFO: Loaded dataset with 10 rows
+2025-01-25 02:01:03,900 - INFO: Use pytorch device_name: mps
+2025-01-25 02:01:03,901 - INFO: Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-01-25 02:01:15,723 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:01:15,735 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 02:01:18,652 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:01:18,656 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 02:01:22,716 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:01:22,719 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 02:01:25,146 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:01:25,150 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 02:01:27,910 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:01:27,914 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 02:01:34,698 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:01:34,701 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 02:01:36,781 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:01:36,786 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 02:01:44,127 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:01:44,131 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 02:01:47,310 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:01:47,314 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 02:01:55,022 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:01:55,026 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 02:02:00,520 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:02:00,523 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 02:02:03,230 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:02:03,234 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 02:02:05,154 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:02:05,164 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 02:02:08,792 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:02:08,796 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 02:02:10,110 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:02:10,113 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 02:02:13,315 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:02:13,321 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 02:02:16,760 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:02:16,763 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 02:02:24,528 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:02:24,530 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 02:02:32,062 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:02:32,071 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 02:02:32,886 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:02:32,889 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 02:02:35,753 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:02:35,757 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 02:02:37,388 - WARNING: NER Error: 'entity'
+2025-01-25 02:02:49,300 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:02:49,307 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 02:03:00,410 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:03:00,414 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 02:03:11,571 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:03:11,574 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 02:03:14,690 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:03:14,695 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 02:03:18,022 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:03:18,025 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 02:03:19,160 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:03:19,164 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 02:03:20,619 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:03:20,623 - WARNING: JSON Parsing Error (Attempt 1)
+2025-01-25 02:03:24,791 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:03:24,794 - WARNING: JSON Parsing Error (Attempt 2)
+2025-01-25 02:03:32,259 - INFO: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-01-25 02:03:32,263 - WARNING: JSON Parsing Error (Attempt 3)
+2025-01-25 02:03:32,277 - INFO: Processed 10 rows
+2025-01-25 02:03:32,282 - INFO: Total Nodes: 10
+2025-01-25 02:03:32,285 - INFO: Total Edges: 0
+2025-01-25 02:03:32,322 - INFO: Top Influential Nodes:
+2025-01-25 02:03:32,324 - INFO: Node: nan, Influence Score: 0.09999999999999999
+2025-01-25 02:03:32,325 - INFO: Node: nan, Influence Score: 0.09999999999999999
+2025-01-25 02:03:32,326 - INFO: Node: nan, Influence Score: 0.09999999999999999
+2025-01-25 02:03:32,327 - INFO: Node: nan, Influence Score: 0.09999999999999999
+2025-01-25 02:03:32,328 - INFO: Node: nan, Influence Score: 0.09999999999999999
+2025-01-25 02:03:32,328 - INFO: Node: nan, Influence Score: 0.09999999999999999
+2025-01-25 02:03:32,328 - INFO: Node: nan, Influence Score: 0.09999999999999999
+2025-01-25 02:03:32,328 - INFO: Node: 949.0, Influence Score: 0.09999999999999999
+2025-01-25 02:03:32,329 - INFO: Node: nan, Influence Score: 0.09999999999999999
+2025-01-25 02:03:32,329 - INFO: Node: nan, Influence Score: 0.09999999999999999
+2025-01-25 02:03:32,331 - ERROR: An error occurred: division by zero
+2025-01-25 02:24:01,419 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,420 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,421 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,421 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,422 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,423 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,424 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,424 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,425 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,426 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,428 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,429 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,430 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,431 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,432 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,433 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,434 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,436 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,437 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,438 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,439 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,441 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,441 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,442 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,444 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,445 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,446 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,447 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,448 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,490 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,491 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,492 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,493 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,494 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,495 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,496 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,497 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,498 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,498 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,499 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,502 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,510 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,516 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,518 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,519 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,520 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,521 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,523 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,523 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,528 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,529 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,530 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,531 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,533 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,534 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,536 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,537 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:01,537 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,210 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,211 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,212 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,212 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,213 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,214 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,215 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,215 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,216 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,217 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,218 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,219 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,219 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,220 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,221 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,221 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,222 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,222 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,223 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,224 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,225 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,226 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,227 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,228 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,228 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,229 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,230 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,231 - WARNING: posx and posy should be finite values
+2025-01-25 02:24:02,233 - WARNING: posx and posy should be finite values
+2025-01-25 04:30:09,276 - INFO: Use pytorch device_name: mps
+2025-01-25 04:30:09,277 - INFO: Load pretrained SentenceTransformer: all-MiniLM-L6-v2

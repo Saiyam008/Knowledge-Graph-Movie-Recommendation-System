@@ -1,0 +1,219 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>KnowledgeGraph AI</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+        <style>
+            body {
+                background-color: #f4f6f9;
+                font-family: 'Arial', sans-serif;
+            }
+            .container {
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 2rem;
+            }
+            .card {
+                border: none;
+                box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+                border-radius: 15px;
+            }
+            #response {
+                min-height: 300px;
+                background-color: #ffffff;
+                border-radius: 10px;
+                padding: 20px;
+                white-space: pre-wrap;
+                line-height: 1.6;
+            }
+            .query-input {
+                border-radius: 50px;
+                padding: 15px 25px;
+                font-size: 16px;
+            }
+            .submit-btn {
+                border-radius: 50px;
+                padding: 12px 25px;
+                background-color: #4a90e2;
+                color: white;
+                transition: all 0.3s ease;
+            }
+            .submit-btn:hover {
+                background-color: #357abd;
+                transform: translateY(-2px);
+            }
+            #loading {
+                display: none;
+                text-align: center;
+                margin-top: 20px;
+            }
+            .spinner {
+                width: 50px;
+                height: 50px;
+                border: 5px solid #f3f3f3;
+                border-top: 5px solid #4a90e2;
+                border-radius: 50%;
+                animation: spin 1s linear infinite;
+                margin: 0 auto;
+            }
+            .metrics-card {
+                background-color: #fff;
+                padding: 1rem;
+                border-radius: 10px;
+                margin-bottom: 1rem;
+            }
+            .metric-value {
+                font-size: 1.5rem;
+                font-weight: bold;
+                color: #4a90e2;
+            }
+            .metric-label {
+                font-size: 0.9rem;
+                color: #666;
+            }
+            .metrics-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 1rem;
+                margin-top: 1rem;
+            }
+            @keyframes spin {
+                0% { transform: rotate(0deg); }
+                100% { transform: rotate(360deg); }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container mt-5">
+            <div class="card">
+                <div class="card-body p-5">
+                    <h1 class="text-center mb-4" style="color: #4a90e2;">
+                        🎬🧠 CineAI
+                    </h1>
+                    <div class="input-group mb-4">
+                        <input 
+                            type="text" 
+                            id="queryInput" 
+                            class="form-control query-input" 
+                            placeholder="Ask me anything about movies..."
+                            aria-label="Movie Query"
+                        >
+                        <button 
+                            class="btn submit-btn" 
+                            type="button" 
+                            onclick="submitQuery()"
+                        >
+                            Generate
+                        </button>
+                    </div>
+                    
+                    <div id="loading">
+                        <div class="spinner"></div>
+                        <p class="text-center mt-2">Generating response...</p>
+                    </div>
+                    
+                    <div 
+                        id="response" 
+                        class="mt-4 p-3" 
+                        style="border: 1px solid #e0e0e0;"
+                    >
+                        Your AI-powered movie knowledge awaits...
+                    </div>
+                </div>
+            </div>
+            <!-- Metrics Dashboard -->
+            <div class="card">
+                <div class="card-body">
+                    <h2 class="card-title mb-4">Performance Metrics</h2>
+                    <div class="metrics-grid" id="metricsGrid">
+                        <!-- Metrics will be dynamically inserted here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            function formatNumber(number) {
+                return typeof number === 'number' ? number.toFixed(2) : 'N/A';
+            }
+
+            function updateMetrics(metrics) {
+                const metricsGrid = document.getElementById('metricsGrid');
+                metricsGrid.innerHTML = ''; // Clear existing metrics
+
+                // Helper function to create a metric card
+                function createMetricCard(label, value, unit = '') {
+                    return `
+                        <div class="metrics-card">
+                            <div class="metric-value">${formatNumber(value)}${unit}</div>
+                            <div class="metric-label">${label}</div>
+                        </div>
+                    `;
+                }
+
+                // Add core metrics
+                metricsGrid.innerHTML += createMetricCard('Total Queries', metrics.total_queries);
+                metricsGrid.innerHTML += createMetricCard('Success Rate', metrics.success_rate, '%');
+                metricsGrid.innerHTML += createMetricCard('Avg Response Time', metrics.avg_response_time, 's');
+                metricsGrid.innerHTML += createMetricCard('Avg Context Retrieval Time', metrics.avg_context_retrieval_time, 's');
+                metricsGrid.innerHTML += createMetricCard('Avg Embedding Time', metrics.avg_embedding_time, 's');
+                metricsGrid.innerHTML += createMetricCard('Avg Generation Time', metrics.avg_response_generation_time, 's');
+                metricsGrid.innerHTML += createMetricCard('Avg Similarity Score', metrics.avg_similarity_score);
+                metricsGrid.innerHTML += createMetricCard('Avg Context Nodes', metrics.avg_context_nodes);
+
+                // Add latency percentiles if available
+                if (metrics.latency_percentiles) {
+                    const percentiles = metrics.latency_percentiles;
+                    Object.entries(percentiles).forEach(([percentile, value]) => {
+                        metricsGrid.innerHTML += createMetricCard(
+                            `${percentile.toUpperCase()} Latency`, 
+                            value,
+                            's'
+                        );
+                    });
+                }
+            }
+            
+            function submitQuery() {
+                const queryInput = document.getElementById('queryInput');
+                const responseDiv = document.getElementById('response');
+                const loadingDiv = document.getElementById('loading');
+                
+                // Validate input
+                if (!queryInput.value.trim()) {
+                    responseDiv.innerHTML = 'Please enter a query.';
+                    return;
+                }
+
+                // Show loading
+                responseDiv.innerHTML = '';
+                loadingDiv.style.display = 'block';
+
+                axios.post('/query', { query: queryInput.value })
+                    .then(response => {
+                        loadingDiv.style.display = 'none';
+                        responseDiv.innerHTML = response.data.response;
+                    })
+                    .catch(error => {
+                        loadingDiv.style.display = 'none';
+                        responseDiv.innerHTML = 
+                            "Error: " + 
+                            (error.response ? error.response.data.error : error.message);
+                    });
+            }
+
+            // Allow Enter key to submit
+            document.getElementById('queryInput').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    submitQuery();
+                }
+            });
+        </script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+    </html>
+    
