@@ -10,14 +10,14 @@ The system implements **Cache-Augmented Generation (CAG) & Knowledge Graph RAG**
 
 ```mermaid
 graph TD
-    User([User Natural Language Query]) --> Web[Flask Web Interface]
-    Web --> NLP[SpaCy NLP & Entity Parsing]
-    NLP --> Emb[SentenceTransformer Embeddings]
-    Emb --> KG[Knowledge Graph Search & Vector Matching]
-    KG --> Context[Graph Context & Multi-Hop Entity Aggregation]
-    Context --> LLM[Ollama LLaMA 3.2 Reasoning Engine]
-    LLM --> Recs[Explainable Recommendations + Metadata]
-    Recs --> UI[Interactive Web Dashboard]
+    User["User Natural Language Query"] --> Web["Flask Web Interface"]
+    Web --> NLP["SpaCy NLP and Entity Parsing"]
+    NLP --> Emb["SentenceTransformer Embeddings"]
+    Emb --> KG["Knowledge Graph Search and Vector Matching"]
+    KG --> Context["Graph Context and Multi-Hop Entity Aggregation"]
+    Context --> LLM["Ollama LLaMA 3.2 Reasoning Engine"]
+    LLM --> Recs["Explainable Recommendations and Metadata"]
+    Recs --> UI["Interactive Web Dashboard"]
 ```
 
 ---
